@@ -6,13 +6,38 @@ Adopte un dinosaure, un chaton ou un capybara en 3D sur ton tableau de bord Home
 
 ![Piko fait coucou](https://raw.githubusercontent.com/Inter-Raptor/PikoLife/028cb62054231a6eaa8ad7a60f1f9cd429655a73/images/PikoLife.gif)
 
-## Français
+## PikoLife 13.0.0 en quatre langues
 
-PikoLife parle français, anglais, espagnol et allemand. Choisis un drapeau à l’adoption ou ouvre Menu → Profil → Langue. La carte vérifie les nouvelles versions de ce dépôt et peut signaler une mise à jour par un point rouge. Installe la mise à jour dans HACS puis actualise le tableau de bord. Exporte ta partie avant et garde ton entrée Texte actuelle.
+| Langue | Changer de langue | Vérifier la version |
+|---|---|---|
+| 🇫🇷 Français | Menu → Profil → Langue | Profil → Mises à jour |
+| 🇬🇧 English | Menu → Profile → Language | Profile → Updates |
+| 🇪🇸 Español | Menú → Perfil → Idioma | Perfil → Actualizaciones |
+| 🇩🇪 Deutsch | Menü → Profil → Sprache | Profil → Updates |
 
-## English
+### 🇫🇷 Français
+Choisis un drapeau à l’adoption ou ouvre **Menu → Profil → Langue**. Les soins, les collections, les mini-jeux et les messages s’adaptent à ta langue. Tu gardes ton animal et sa progression.
 
-Choose French, English, Spanish or German at adoption or under Menu → Profile → Language. Export a backup, update the card in HACS and refresh your dashboard. Keep your existing Text helper. Daily release checks can be disabled under Profile → Updates.
+### 🇬🇧 English
+Choose a flag when adopting your pet or go to **Menu → Profile → Language**. Care actions, collections, mini-games and messages are now available in English. Switching languages keeps your pet and progress.
+
+### 🇪🇸 Español
+Elige una bandera al adoptar a tu mascota o entra en **Menú → Perfil → Idioma**. Los cuidados, las colecciones, los minijuegos y los mensajes están disponibles en español. Cambiar de idioma conserva tu partida.
+
+### 🇩🇪 Deutsch
+Wähle bei der Adoption eine Flagge oder öffne **Menü → Profil → Sprache**. Pflege, Sammlungen, Minispiele und Nachrichten gibt es jetzt auf Deutsch. Dein Tier und dein Spielstand bleiben beim Sprachwechsel erhalten.
+
+## HACS
+
+- **FR** Exporte ta partie, mets à jour PikoLife dans HACS et actualise le tableau de bord. Garde la même entrée Texte.
+- **EN** Export your save, update PikoLife in HACS and refresh your dashboard. Keep the same Text helper.
+- **ES** Exporta tu partida, actualiza PikoLife en HACS y recarga el panel. Conserva el mismo ayudante de texto.
+- **DE** Exportiere deinen Spielstand, aktualisiere PikoLife in HACS und lade das Dashboard neu. Behalte denselben Text-Helfer.
+
+**Auto** · FR Vérification quotidienne sur GitHub · EN Daily GitHub check · ES Comprobación diaria en GitHub · DE Tägliche Prüfung auf GitHub.
+
+
+**Tu as installé PikoLife avec Terminal & SSH ?** [Suis la procédure dédiée](https://github.com/Inter-Raptor/PikoLife/blob/main/MISE-A-JOUR.md). Les deux modes d’installation utilisent des sauvegardes distinctes par défaut.
 
 ## Installation avec HACS
 
