@@ -6,6 +6,14 @@ Adopte un dinosaure, un chaton ou un capybara en 3D sur ton tableau de bord Home
 
 ![Piko fait coucou](https://raw.githubusercontent.com/Inter-Raptor/PikoLife/028cb62054231a6eaa8ad7a60f1f9cd429655a73/images/PikoLife.gif)
 
+## Français
+
+PikoLife parle français, anglais, espagnol et allemand. Choisis un drapeau à l’adoption ou ouvre Menu → Profil → Langue. La carte vérifie les nouvelles versions de ce dépôt et peut signaler une mise à jour par un point rouge. Installe la mise à jour dans HACS puis actualise le tableau de bord. Exporte ta partie avant et garde ton entrée Texte actuelle.
+
+## English
+
+Choose French, English, Spanish or German at adoption or under Menu → Profile → Language. Export a backup, update the card in HACS and refresh your dashboard. Keep your existing Text helper. Daily release checks can be disabled under Profile → Updates.
+
 ## Installation avec HACS
 
 1. Dans HACS, ouvre le menu **⋮ → Dépôts personnalisés**. Ajoute `https://github.com/Inter-Raptor/PikoLife-Card` dans la catégorie **Tableau de bord / Dashboard**.
@@ -35,4 +43,4 @@ Exporte la partie avant une mise à jour. Pour désinstaller, retire uniquement 
 
 ## Développement
 
-Version indépendante basée sur [PikoLife V12](https://github.com/Inter-Raptor/PikoLife/tree/028cb62054231a6eaa8ad7a60f1f9cd429655a73). Lance `node tools/build-hacs.mjs` avec Node.js 20 ou plus récent pour produire `dist/PikoLife-Card.js`. Les fichiers sources sont locaux. Three.js et sa notice MIT sont intégrés dans le jeu. La validation HACS utilise la catégorie `plugin`.
+Version indépendante basée sur [PikoLife V13](https://github.com/Inter-Raptor/PikoLife/tree/v13.0.0). Lance `node tools/build-hacs.mjs` avec Node.js 20 ou plus récent pour produire `dist/PikoLife-Card.js`. Les fichiers sources sont locaux. Three.js et sa notice MIT sont intégrés dans le jeu. La validation HACS utilise la catégorie `plugin`.
